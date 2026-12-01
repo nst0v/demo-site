@@ -73,3 +73,5 @@
 @media(max-width:360px){.site-header>.brand{font-size:18px;gap:8px}.site-header .brand-mark{width:28px}.site-header .brand-mark>img{width:28px;height:32px}.site-header .brand-caption{font-size:8px}.header-contacts .contact-channels{gap:5px}.header-contacts .channel-icon{width:32px;height:34px;flex-basis:32px}.header-contacts .button{width:32px;min-height:34px;padding:4px}.header-contacts .channel-icon>img{width:23px;height:23px}.header-contacts .avito-pin{width:22px;height:22px}.menu-toggle{width:36px;height:36px}.site-header{gap:6px}}
 @media(max-width:650px){.hero-actions{flex-direction:row}}
 @media(max-width:650px){.footer-top>.footer-tagline{order:2}}
+
+.static-contact{margin-top:24px}.static-contact p{color:var(--muted);font-size:15px;line-height:1.65}.static-contact-button{margin-top:20px;justify-content:center;width:100%}.mobile-actions .button-request:only-child{width:100%;justify-content:center}
