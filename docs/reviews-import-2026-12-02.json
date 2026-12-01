@@ -1,0 +1,132 @@
+{
+  "source": "Четыре скриншота профиля Авито, предоставленные пользователем 2 декабря 2026",
+  "beforeCount": 12,
+  "addedCount": 11,
+  "totalCount": 23,
+  "serviceCount": 12,
+  "purchaseCount": 11,
+  "sellerRepliesIncluded": false,
+  "added": [
+    {
+      "author": "МАСТЕР",
+      "rating": 5,
+      "dateLabel": "9 января",
+      "datePublished": null,
+      "text": "Отличный продавец.",
+      "service": "Перфоратор HR 2810",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Александр",
+      "rating": 5,
+      "dateLabel": "30 июня 2024",
+      "datePublished": "2024-06-30",
+      "text": "Все супер",
+      "service": "Коляска 3 в 1 Verdi Sonic Plus",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Сергей Котов",
+      "rating": 5,
+      "dateLabel": "15 мая 2024",
+      "datePublished": "2024-05-15",
+      "text": "Все хорошо,порадовало что сделали доставку к месту работы, хороший продавец советую",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Владимир",
+      "rating": 5,
+      "dateLabel": "7 мая 2024",
+      "datePublished": "2024-05-07",
+      "text": "спасибо",
+      "service": "Принтер мфу samsung scx 4200",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Родное сердце",
+      "rating": 5,
+      "dateLabel": "30 апреля 2024",
+      "datePublished": "2024-04-30",
+      "text": "Всё хорошо 👍",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "3D Дмитрий",
+      "rating": 5,
+      "dateLabel": "27 марта 2024",
+      "datePublished": "2024-03-27",
+      "text": "Всё отлично! Буду брать ещё!",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Анатолий",
+      "rating": 5,
+      "dateLabel": "19 сентября 2023",
+      "datePublished": "2023-09-19",
+      "text": "Смазка оригинал,отличного качества-советую к приобретению!",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Vadim Soleew",
+      "rating": 5,
+      "dateLabel": "5 августа 2023",
+      "datePublished": "2023-08-05",
+      "text": "все отлично смазка хорошая",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Sdek",
+      "rating": 5,
+      "dateLabel": "24 июня 2023",
+      "datePublished": "2023-06-24",
+      "text": "Общительный продавец,товар отправил своевременно! Рекомендую данного продавца👍",
+      "service": "Шумоизоляция для автомобиля",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Алексей Б",
+      "rating": 5,
+      "dateLabel": "10 апреля 2023",
+      "datePublished": "2023-04-10",
+      "text": "сделка состоялась очень ответственный продавец таких уже мало молодец удачных продаж всем советую Спасибо за смазку",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Екатерина",
+      "rating": 5,
+      "dateLabel": "25 февраля 2021",
+      "datePublished": "2021-02-25",
+      "text": "Проволока хорошего качества. Даже привезли на дом!",
+      "service": "Сварочная проволока",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    }
+  ]
+}

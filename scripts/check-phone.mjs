@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { formatPhoneInput, phoneCaretPosition } from '../assets/phone-input.js';
+
+assert.equal(formatPhoneInput(''), '');
+assert.equal(formatPhoneInput('letters'), '');
+assert.equal(formatPhoneInput('7'), '+7 ');
+assert.equal(formatPhoneInput('8'), '+7 ');
+assert.equal(formatPhoneInput('9'), '+7 (9');
+assert.equal(formatPhoneInput('9991234567'), '+7 (999) 123-45-67');
+assert.equal(formatPhoneInput('79991234567'), '+7 (999) 123-45-67');
+assert.equal(formatPhoneInput('8 (999) 123-45-67'), '+7 (999) 123-45-67');
+assert.equal(formatPhoneInput('+7 (831) 234-56-78'), '+7 (831) 234-56-78');
+assert.equal(formatPhoneInput('799912345678901'), '+7 (999) 123-45-67');
+assert.equal(formatPhoneInput('8768686868'), '+7 (768) 686-86-8');
+assert.equal(formatPhoneInput('+7 (999) 123-45-67').length, 18);
+assert.equal(phoneCaretPosition('+7 (999) 123-45-67', 4), 9, 'Курсор пропускает закрывающую скобку и пробел');
+assert.equal(phoneCaretPosition('+7 (999) 123-45-67', 7), 13, 'Курсор пропускает дефис');
+assert.equal(phoneCaretPosition('+7 (999) 123-45-67', 11), 18);
+assert.equal(phoneCaretPosition('+7 (99', 3), 6);
+console.log('Проверено: живая маска +7, ввод и вставка номера, длина и положение курсора.');

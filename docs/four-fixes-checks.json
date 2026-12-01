@@ -1,0 +1,146 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "city": {
+        "left": 20,
+        "right": 156,
+        "top": 89.5,
+        "bottom": 128.5
+      },
+      "phone": {
+        "left": 166,
+        "top": 89,
+        "bottom": 129
+      }
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "city": {
+        "left": 20,
+        "right": 173.109375,
+        "top": 99.25,
+        "bottom": 118.75
+      },
+      "phone": {
+        "left": 221,
+        "top": 89,
+        "bottom": 129
+      }
+    },
+    {
+      "width": 651,
+      "scrollWidth": 651,
+      "city": {
+        "left": 388.59375,
+        "right": 486.09375,
+        "top": 21.5,
+        "bottom": 60.5
+      },
+      "phone": {
+        "left": 502.09375,
+        "top": 20,
+        "bottom": 62
+      }
+    },
+    {
+      "width": 700,
+      "scrollWidth": 700,
+      "city": {
+        "left": 398.453125,
+        "right": 516,
+        "top": 21.5,
+        "bottom": 60.5
+      },
+      "phone": {
+        "left": 532,
+        "top": 20,
+        "bottom": 62
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "city": {
+        "left": 441.875,
+        "right": 584,
+        "top": 21.5,
+        "bottom": 60.5
+      },
+      "phone": {
+        "left": 600,
+        "top": 20,
+        "bottom": 62
+      }
+    },
+    {
+      "width": 900,
+      "scrollWidth": 900,
+      "city": {
+        "left": 556.390625,
+        "right": 716,
+        "top": 31.25,
+        "bottom": 50.75
+      },
+      "phone": {
+        "left": 732,
+        "top": 20,
+        "bottom": 62
+      }
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "city": {
+        "left": 570.515625,
+        "right": 738.96875,
+        "top": 37.59375,
+        "bottom": 58.390625
+      },
+      "phone": {
+        "left": 754.96875,
+        "top": 27,
+        "bottom": 69
+      }
+    },
+    {
+      "width": 1150,
+      "scrollWidth": 1150,
+      "city": {
+        "left": 696.515625,
+        "right": 864.96875,
+        "top": 37.59375,
+        "bottom": 58.390625
+      },
+      "phone": {
+        "left": 880.96875,
+        "top": 27,
+        "bottom": 69
+      }
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "city": {
+        "left": 913.6875,
+        "right": 1090.96875,
+        "top": 36.953125,
+        "bottom": 59.046875
+      },
+      "phone": {
+        "left": 1106.96875,
+        "top": 27,
+        "bottom": 69
+      }
+    }
+  ],
+  "scenarios": [
+    "Live mask: sequential typing,+7 and8,truncation at18,Backspace across punctuation,selected-digit replacement,clear,letters blocked,paste,foreign and oversized paste rejected",
+    "Validation retained and canonical+7 number submitted;confirmed success unchanged;no real request sent",
+    "MAX hover background/border change;deferred link preserved"
+  ],
+  "errors": [],
+  "overflowing": []
+}

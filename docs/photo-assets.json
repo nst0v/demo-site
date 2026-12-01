@@ -1,0 +1,147 @@
+{
+  "source": "Пользователь загрузил 8 оригинальных WebP в assets/images/; содержание осмотрено, исходные файлы сохранены без изменений.",
+  "photos": [
+    {
+      "src": "assets/img/00-oblozhka.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Срубка железобетонных свай на объекте с помощью сваереза",
+      "caption": "Срубка железобетонных свай",
+      "hero": true,
+      "variants": [
+        {
+          "src": "assets/img/00-oblozhka-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/00-oblozhka-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "assets/img/00-oblozhka.webp",
+          "width": 1672
+        }
+      ],
+      "source": "assets/images/00-oblozhka.webp",
+      "mobile": {
+        "src": "assets/img/00-oblozhka-mobile.webp",
+        "width": 360,
+        "height": 565
+      }
+    },
+    {
+      "src": "assets/img/01-gidravlicheskaya-srubka.webp",
+      "width": 1080,
+      "height": 773,
+      "alt": "Сваерез на оголовке железобетонной сваи",
+      "caption": "Обработка оголовков сваерезом",
+      "variants": [
+        {
+          "src": "assets/img/01-gidravlicheskaya-srubka-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/01-gidravlicheskaya-srubka.webp",
+          "width": 1080
+        }
+      ],
+      "source": "assets/images/01-gidravlicheskaya-srubka.webp"
+    },
+    {
+      "src": "assets/img/02-svaya-zimoy.webp",
+      "width": 421,
+      "height": 921,
+      "alt": "Оголовок бетонной сваи с арматурными выпусками на заснеженном участке",
+      "caption": "Свая с арматурными выпусками зимой",
+      "variants": [
+        {
+          "src": "assets/img/02-svaya-zimoy.webp",
+          "width": 421
+        }
+      ],
+      "source": "assets/images/02-svaya-zimoy.webp"
+    },
+    {
+      "src": "assets/img/03-ruchnaya-srubka.webp",
+      "width": 1280,
+      "height": 920,
+      "alt": "Рабочий обрабатывает оголовок сваи ручным инструментом",
+      "caption": "Ручная обработка оголовков",
+      "variants": [
+        {
+          "src": "assets/img/03-ruchnaya-srubka-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/03-ruchnaya-srubka.webp",
+          "width": 1280
+        }
+      ],
+      "source": "assets/images/03-ruchnaya-srubka.webp"
+    },
+    {
+      "src": "assets/img/04-armatura.webp",
+      "width": 421,
+      "height": 520,
+      "alt": "Выпуски арматуры над обработанным бетонным оголовком",
+      "caption": "Арматура после обработки оголовка",
+      "variants": [
+        {
+          "src": "assets/img/04-armatura.webp",
+          "width": 421
+        }
+      ],
+      "source": "assets/images/04-armatura.webp"
+    },
+    {
+      "src": "assets/img/05-gidravlicheskiy-svaerez.webp",
+      "width": 800,
+      "height": 458,
+      "alt": "Сваерез на цепях вокруг бетонного оголовка",
+      "caption": "Сваерез в работе",
+      "variants": [
+        {
+          "src": "assets/img/05-gidravlicheskiy-svaerez-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/05-gidravlicheskiy-svaerez.webp",
+          "width": 800
+        }
+      ],
+      "source": "assets/images/05-gidravlicheskiy-svaerez.webp"
+    },
+    {
+      "src": "assets/img/06-svaynoe-pole.webp",
+      "width": 520,
+      "height": 760,
+      "alt": "Ряд бетонных свай с арматурными выпусками на участке",
+      "caption": "Свайное поле на объекте",
+      "variants": [
+        {
+          "src": "assets/img/06-svaynoe-pole.webp",
+          "width": 520
+        }
+      ],
+      "source": "assets/images/06-svaynoe-pole.webp"
+    },
+    {
+      "src": "assets/img/07-metallicheskie-ogolovki.webp",
+      "width": 1000,
+      "height": 706,
+      "alt": "Бетонные сваи с установленными металлическими оголовками",
+      "caption": "Металлические оголовки свай",
+      "variants": [
+        {
+          "src": "assets/img/07-metallicheskie-ogolovki-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/07-metallicheskie-ogolovki.webp",
+          "width": 1000
+        }
+      ],
+      "source": "assets/images/07-metallicheskie-ogolovki.webp"
+    }
+  ]
+}

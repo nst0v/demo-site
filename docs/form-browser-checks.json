@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-02",
+  "widths": [
+    {
+      "width": 375,
+      "scrollWidth": 375
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "scenarios": [
+    "375/768/1440: six works,23 reviews,three preview photo reviews,temporary call icons,MAX placeholder,Avito label,Webprizma link,inside-field placeholders,no overflow",
+    "Validation: required fields,focus to first error,invalid names,short phone from user screenshot,repeated digits,foreign prefix;ten mobile digits normalized to +7",
+    "Confirmed success only: exactly Заявка отправлена,no draft/copy/delivery text;pending fields disabled,one request,normalized payload",
+    "Server field errors,rate limit,server failure,ok:false and network error never show success;values retained and fields re-enabled"
+  ],
+  "accessibility": [],
+  "errors": [],
+  "passed": true
+}

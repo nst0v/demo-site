@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-02",
+  "count": 23,
+  "added": 11,
+  "serviceReviews": 12,
+  "purchaseReviews": 11,
+  "widths": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "clipPath": "none"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "clipPath": "inset(0px 0px 0px 44%)"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clipPath": "inset(0px 0px 0px 44%)"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

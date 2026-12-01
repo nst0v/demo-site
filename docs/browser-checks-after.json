@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-02",
+  "widths": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "noOverflow": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "noOverflow": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "noOverflow": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "noOverflow": true
+    }
+  ],
+  "scenarios": [
+    "Work gallery: cover00,7 photos, arrows, Escape and focus return; review photos:7 in5 independent groups, wrap within group, single photo navigation hidden",
+    "Mobile menu: open, Escape, focus return, close on navigation",
+    "Form: invalid input blocked, valid fallback, optional description, clipboard",
+    "Mocked Telegram frontend: success, missing config, rate limit, server error, network error",
+    "Reduced motion: no hidden reveals, static counters, no smooth scroll",
+    "No JavaScript: content, reviews and native accordion accessible; submit disabled"
+  ],
+  "accessibility": [],
+  "errors": [],
+  "httpFailures": []
+}

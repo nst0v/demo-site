@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img">
+  <title>Оголовок сваи</title>
+<rect width="32" height="32" rx="6" fill="#17191B"/>
+<path d="M4 17 15 22 15 29 4 24Z" fill="#FFAE71" />
+<path d="M17 22 28 17V24L17 29Z" fill="#CA784A" />
+<path d="M6 8 9 6.6V16L6 17.3ZM14 4.2 17 3V17.1L14 18.5ZM22 7.5 25 6.1V15.2L22 16.6Z" fill="#FFD0A4" />
+</svg>

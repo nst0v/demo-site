@@ -1,0 +1,721 @@
+{
+  "meta": {
+    "title": "Срезка и распушовка свай в Нижнем Новгороде",
+    "description": "Срезка, срубка железобетонных свай и распушовка оголовков в Нижнем Новгороде и области. Фотографии работ, отзывы заказчиков, связь с Артёмом.",
+    "siteUrl": null
+  },
+  "business": {
+    "name": "Артём",
+    "city": "Нижний Новгород",
+    "phone": "+9 (999) 999-99-99",
+    "address": null,
+    "profileUrl": null,
+    "area": "Нижний Новгород и Нижегородская область по договорённости",
+    "experience": null,
+    "warranty": null,
+    "contract": null,
+    "equipment": null,
+    "arrivalTime": null,
+    "showPhone": true,
+    "maxUrl": null
+  },
+  "source": {
+    "listingUrl": "https://www.avito.ru/nizhniy_novgorod/predlozheniya_uslug/raspushovka_svay_zhbsrezka_i_srubka_svay_3929540171",
+    "listingTitle": "Распушовка Свай жб,Срезка и Срубка свай",
+    "snapshotNote": "Данные и отзывы перенесены с предоставленных скриншотов Авито. Фотографии объявления и отзывов добавлены пользователем.",
+    "accessStatus": "blocked",
+    "listingDescription": null
+  },
+  "rating": {
+    "value": 5,
+    "count": 23,
+    "best": 5,
+    "source": "user-screenshots"
+  },
+  "hero": {
+    "title": "Срезка и распушовка свай",
+    "lead": "Подготовка оголовков под ростверк: срезка бетона до нужной отметки и работа с выпусками арматуры.",
+    "sellingPoints": [
+      "Срезка оголовков",
+      "Срубка бетона",
+      "Распушовка свай"
+    ],
+    "photo": {
+      "src": "assets/img/00-oblozhka.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Срубка железобетонных свай на объекте с помощью сваереза",
+      "caption": "Срубка железобетонных свай",
+      "variants": [
+        {
+          "src": "assets/img/00-oblozhka-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/00-oblozhka-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "assets/img/00-oblozhka.webp",
+          "width": 1672
+        }
+      ],
+      "mobile": {
+        "src": "assets/img/00-oblozhka-mobile.webp",
+        "width": 360,
+        "height": 565
+      }
+    }
+  },
+  "services": [
+    {
+      "id": "srezka",
+      "name": "Срезка свай",
+      "description": "Ровные оголовки на нужной отметке — основа для следующего этапа строительства.",
+      "icon": "assets/icons/cut.svg",
+      "illustration": {
+        "src": "assets/illustrations/cut.svg",
+        "width": 232,
+        "height": 194,
+        "alt": "Отделённая верхушка железобетонной сваи"
+      }
+    },
+    {
+      "id": "srubka",
+      "name": "Срубка железобетонных свай",
+      "description": "Удаление лишнего бетона с оголовков железобетонных свай.",
+      "icon": "assets/icons/break.svg",
+      "illustration": {
+        "src": "assets/illustrations/break.svg",
+        "width": 232,
+        "height": 194,
+        "alt": "Зубило скалывает бетон оголовка сваи"
+      }
+    },
+    {
+      "id": "raspushovka",
+      "name": "Распушовка свай",
+      "description": "Подготовка оголовков и выпусков арматуры для устройства ростверка.",
+      "icon": "assets/icons/rebar.svg",
+      "illustration": {
+        "src": "assets/illustrations/rebar.svg",
+        "width": 232,
+        "height": 194,
+        "alt": "Открытые выпуски арматуры после распушовки"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "Заявка",
+      "description": "Напишите на Авито или оставьте заявку. Расскажите об объекте и пришлите фото свай."
+    },
+    {
+      "title": "Замер и расчёт",
+      "description": "Обсудим объём, требования к оголовкам, стоимость и удобную дату."
+    },
+    {
+      "title": "Работа",
+      "description": "Срезка, срубка или распушовка свай по согласованной задаче."
+    },
+    {
+      "title": "Приёмка",
+      "description": "Проверьте результат: отметки оголовков и подготовку арматуры."
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Аккуратная работа",
+      "description": "Александр отмечает в отзыве, что сваи были распушены качественно, быстро и аккуратно.",
+      "reviewAuthor": "Александр"
+    },
+    {
+      "title": "Уборка после работы",
+      "description": "Александр пишет о сборе мусора в мешки. Пользователь «частник» также отмечает, что мусор был собран.",
+      "reviewAuthor": "Александр, частник"
+    },
+    {
+      "title": "Пунктуальность",
+      "description": "Игорь шишкин называет исполнителя пунктуальным и ответственным. Срок для вашего объекта согласуйте отдельно.",
+      "reviewAuthor": "Игорь шишкин"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/img/01-gidravlicheskaya-srubka.webp",
+      "width": 1080,
+      "height": 773,
+      "alt": "Сваерез на оголовке железобетонной сваи",
+      "caption": "Обработка оголовков сваерезом",
+      "variants": [
+        {
+          "src": "assets/img/01-gidravlicheskaya-srubka-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/01-gidravlicheskaya-srubka.webp",
+          "width": 1080
+        }
+      ]
+    },
+    {
+      "src": "assets/img/02-svaya-zimoy.webp",
+      "width": 421,
+      "height": 921,
+      "alt": "Оголовок бетонной сваи с арматурными выпусками на заснеженном участке",
+      "caption": "Свая с арматурными выпусками зимой",
+      "variants": [
+        {
+          "src": "assets/img/02-svaya-zimoy.webp",
+          "width": 421
+        }
+      ]
+    },
+    {
+      "src": "assets/img/03-ruchnaya-srubka.webp",
+      "width": 1280,
+      "height": 920,
+      "alt": "Рабочий обрабатывает оголовок сваи ручным инструментом",
+      "caption": "Ручная обработка оголовков",
+      "variants": [
+        {
+          "src": "assets/img/03-ruchnaya-srubka-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/03-ruchnaya-srubka.webp",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "src": "assets/img/04-armatura.webp",
+      "width": 421,
+      "height": 520,
+      "alt": "Выпуски арматуры над обработанным бетонным оголовком",
+      "caption": "Арматура после обработки оголовка",
+      "variants": [
+        {
+          "src": "assets/img/04-armatura.webp",
+          "width": 421
+        }
+      ]
+    },
+    {
+      "src": "assets/img/05-gidravlicheskiy-svaerez.webp",
+      "width": 800,
+      "height": 458,
+      "alt": "Сваерез на цепях вокруг бетонного оголовка",
+      "caption": "Сваерез в работе",
+      "variants": [
+        {
+          "src": "assets/img/05-gidravlicheskiy-svaerez-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/05-gidravlicheskiy-svaerez.webp",
+          "width": 800
+        }
+      ]
+    },
+    {
+      "src": "assets/img/06-svaynoe-pole.webp",
+      "width": 520,
+      "height": 760,
+      "alt": "Ряд бетонных свай с арматурными выпусками на участке",
+      "caption": "Свайное поле на объекте",
+      "variants": [
+        {
+          "src": "assets/img/06-svaynoe-pole.webp",
+          "width": 520
+        }
+      ]
+    },
+    {
+      "src": "assets/img/07-metallicheskie-ogolovki.webp",
+      "width": 1000,
+      "height": 706,
+      "alt": "Бетонные сваи с установленными металлическими оголовками",
+      "caption": "Металлические оголовки свай",
+      "variants": [
+        {
+          "src": "assets/img/07-metallicheskie-ogolovki-640.webp",
+          "width": 640
+        },
+        {
+          "src": "assets/img/07-metallicheskie-ogolovki.webp",
+          "width": 1000
+        }
+      ],
+      "mobileOnly": true
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Илья",
+      "rating": 5,
+      "dateLabel": "26 октября",
+      "datePublished": null,
+      "text": "Работы по распушовке свай были выполнены в заранее оговоренный срок и без каких либо нареканий.",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Вадим",
+      "rating": 5,
+      "dateLabel": "15 июля",
+      "datePublished": null,
+      "text": "Позвонил договорились на определенный день, Артем приехал раньше на час но это было лучше так как стоял дождь с 8 утра. Работу выполнил менее чем за 4 часа а это 42 сваи 👍 обращайтесь не пожалеете.",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Игорь шишкин",
+      "rating": 5,
+      "dateLabel": "16 июля 2025",
+      "datePublished": "2025-07-16",
+      "text": "Исполнителя рекомендую. Пунктуальный. Ответственный. Старательный. Работу выполнил на отлично.",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false,
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-1-1.webp",
+          "thumbnail": "assets/img/reviews/review-1-1-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "alt": "Работы на участке",
+          "caption": "Работы на участке",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 320
+        },
+        {
+          "src": "assets/img/reviews/review-1-2.webp",
+          "thumbnail": "assets/img/reviews/review-1-2-thumb.webp",
+          "width": 718,
+          "height": 956,
+          "alt": "Обработка железобетонной сваи",
+          "caption": "Обработка железобетонной сваи",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 320
+        }
+      ]
+    },
+    {
+      "author": "Таня",
+      "rating": 5,
+      "dateLabel": "12 июня 2025",
+      "datePublished": "2025-06-12",
+      "text": "Профессионал своего дела! Работа выполнена отлично, побольше бы таких порядочных и честных людей.",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Сергей",
+      "rating": 5,
+      "dateLabel": "11 июня 2025",
+      "datePublished": "2025-06-11",
+      "text": "Мастер просто супер, приехал как и договаривались, за 5 часов работы распушил 45 свай. Работу выполнил на отлично. Побольше бы таких мастеров.",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Александра",
+      "rating": 5,
+      "dateLabel": "4 июня 2025",
+      "datePublished": "2025-06-04",
+      "text": "Это единственный человек на Авито,который отозвался взяться за работу!Все было выполнено качественно и в срок,как и договаривались. По больше бы таких ответственных и отзывчивых представителей данных услуг",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false,
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-2-1.webp",
+          "thumbnail": "assets/img/reviews/review-2-1-thumb.webp",
+          "width": 1280,
+          "height": 589,
+          "alt": "Сваи на объекте",
+          "caption": "Сваи на объекте",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 110
+        }
+      ]
+    },
+    {
+      "author": "Игорь",
+      "rating": 5,
+      "dateLabel": "2 мая 2025",
+      "datePublished": "2025-05-02",
+      "text": "За один день Артем распушил 108 свай 20*20 все быстро аккуратно!",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false,
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-3-1.webp",
+          "thumbnail": "assets/img/reviews/review-3-1-thumb.webp",
+          "width": 881,
+          "height": 1173,
+          "alt": "Общий вид свайного поля",
+          "caption": "Общий вид свайного поля",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 320
+        }
+      ]
+    },
+    {
+      "author": "Максим",
+      "rating": 5,
+      "dateLabel": "31 октября 2024",
+      "datePublished": "2024-10-31",
+      "text": "Договорились быстро. Работа была выполнена в указанный срок, качественно без проблем. Приятно работать с такими специалистами...",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": true
+    },
+    {
+      "author": "Александр",
+      "rating": 5,
+      "dateLabel": "7 октября 2024",
+      "datePublished": "2024-10-07",
+      "text": "Молодой человек приехал в точно обговорённое время, сваи распушил качественно, быстро и аккуратно. Приятным бонусом было то что собрал мусор в мешки. Большая благодарность, буду рекомендовать",
+      "service": "Распушовка Свай жб,Срезка и Срубка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Сергей Ш",
+      "rating": 5,
+      "dateLabel": "8 июня 2024",
+      "datePublished": "2024-06-08",
+      "text": "Искал кто бы подрезал бетонные сваи. Откликнулся только Артем. Обовсем договорились. Все сделал быстро и качественно. Рекомендую",
+      "service": "Срезка, Срубка и распушовка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "частник",
+      "rating": 5,
+      "dateLabel": "8 июня 2024",
+      "datePublished": "2024-06-08",
+      "text": "Работа по распушовке свай выполнена мусор собран, что редко встречается! Рекомендую к сотрудничеству.",
+      "service": "Срезка, Срубка и распушовка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false,
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-4-1.webp",
+          "thumbnail": "assets/img/reviews/review-4-1-thumb.webp",
+          "width": 879,
+          "height": 1175,
+          "alt": "Оголовки свай с выпусками арматуры",
+          "caption": "Оголовки свай с выпусками арматуры",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 321
+        },
+        {
+          "src": "assets/img/reviews/review-4-2.webp",
+          "thumbnail": "assets/img/reviews/review-4-2-thumb.webp",
+          "width": 874,
+          "height": 1171,
+          "alt": "Демонтированный бетон на участке",
+          "caption": "Демонтированный бетон на участке",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 322
+        }
+      ]
+    },
+    {
+      "author": "Николай",
+      "rating": 5,
+      "dateLabel": "23 мая 2024",
+      "datePublished": "2024-05-23",
+      "text": "Распушили сваи, все быстро и четко, всем советую, профессионалы своего дела!",
+      "service": "Срезка, Срубка и распушовка свай",
+      "source": "user-screenshot",
+      "isExcerpt": false,
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-5-1.webp",
+          "thumbnail": "assets/img/reviews/review-5-1-thumb.webp",
+          "width": 885,
+          "height": 1178,
+          "alt": "Оголовок сваи с выпусками арматуры",
+          "caption": "Оголовок сваи с выпусками арматуры",
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 319
+        }
+      ]
+    },
+    {
+      "author": "МАСТЕР",
+      "rating": 5,
+      "dateLabel": "9 января",
+      "datePublished": null,
+      "text": "Отличный продавец.",
+      "service": "Перфоратор HR 2810",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Александр",
+      "rating": 5,
+      "dateLabel": "30 июня 2024",
+      "datePublished": "2024-06-30",
+      "text": "Все супер",
+      "service": "Коляска 3 в 1 Verdi Sonic Plus",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Сергей Котов",
+      "rating": 5,
+      "dateLabel": "15 мая 2024",
+      "datePublished": "2024-05-15",
+      "text": "Все хорошо,порадовало что сделали доставку к месту работы, хороший продавец советую",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Владимир",
+      "rating": 5,
+      "dateLabel": "7 мая 2024",
+      "datePublished": "2024-05-07",
+      "text": "спасибо",
+      "service": "Принтер мфу samsung scx 4200",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Родное сердце",
+      "rating": 5,
+      "dateLabel": "30 апреля 2024",
+      "datePublished": "2024-04-30",
+      "text": "Всё хорошо 👍",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "3D Дмитрий",
+      "rating": 5,
+      "dateLabel": "27 марта 2024",
+      "datePublished": "2024-03-27",
+      "text": "Всё отлично! Буду брать ещё!",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Анатолий",
+      "rating": 5,
+      "dateLabel": "19 сентября 2023",
+      "datePublished": "2023-09-19",
+      "text": "Смазка оригинал,отличного качества-советую к приобретению!",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Vadim Soleew",
+      "rating": 5,
+      "dateLabel": "5 августа 2023",
+      "datePublished": "2023-08-05",
+      "text": "все отлично смазка хорошая",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Sdek",
+      "rating": 5,
+      "dateLabel": "24 июня 2023",
+      "datePublished": "2023-06-24",
+      "text": "Общительный продавец,товар отправил своевременно! Рекомендую данного продавца👍",
+      "service": "Шумоизоляция для автомобиля",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Алексей Б",
+      "rating": 5,
+      "dateLabel": "10 апреля 2023",
+      "datePublished": "2023-04-10",
+      "text": "сделка состоялась очень ответственный продавец таких уже мало молодец удачных продаж всем советую Спасибо за смазку",
+      "service": "Смазка в тубах синяя",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    },
+    {
+      "author": "Екатерина",
+      "rating": 5,
+      "dateLabel": "25 февраля 2021",
+      "datePublished": "2021-02-25",
+      "text": "Проволока хорошего качества. Даже привезли на дом!",
+      "service": "Сварочная проволока",
+      "kind": "purchase",
+      "source": "user-screenshot",
+      "isExcerpt": false
+    }
+  ],
+  "faq": [
+    {
+      "question": "Какие работы вы выполняете?",
+      "answer": "Срезку, срубку и распушовку железобетонных свай. Подготовку оголовков и выпусков арматуры под ростверк."
+    },
+    {
+      "question": "Сколько стоят работы?",
+      "answer": "Стоимость рассчитывается по объёму и задаче. Пришлите фотографии, количество и сечение свай, а также адрес объекта — обсудим работу и расчёт."
+    },
+    {
+      "question": "Что нужно для расчёта стоимости?",
+      "answer": "Пришлите фотографии, количество и сечение свай, нужную отметку оголовков и адрес объекта."
+    },
+    {
+      "question": "Можно ли подготовить арматуру под ростверк?",
+      "answer": "Распушовка включает подготовку оголовков и выпусков арматуры. Перед началом обсудим требования вашего проекта."
+    },
+    {
+      "question": "Выезжаете ли вы в область?",
+      "answer": "Работаю в Нижнем Новгороде. Выезд по Нижегородской области — по договорённости."
+    },
+    {
+      "question": "Как выбрать дату работ?",
+      "answer": "Укажите адрес и желаемую дату в сообщении. Обсудим объём и договоримся о выезде."
+    }
+  ],
+  "contact": {
+    "heading": "Подготовим сваи.\nПродолжите стройку.",
+    "description": "Расскажите о вашем объекте. Обсудим задачу, стоимость и дату работ — напрямую с исполнителем."
+  },
+  "todos": [
+    {
+      "field": "business.phone",
+      "label": "TODO: заменить временный номер из девяток настоящим телефоном исполнителя"
+    },
+    {
+      "field": "business.address",
+      "label": "TODO: точный адрес или подтверждение, что публичный адрес не нужен"
+    },
+    {
+      "field": "business.profileUrl",
+      "label": "TODO: прямая ссылка на профиль исполнителя с отзывами"
+    },
+    {
+      "field": "business.experience",
+      "label": "TODO: подтверждённый стаж исполнителя"
+    },
+    {
+      "field": "business.warranty",
+      "label": "TODO: наличие и условия гарантии"
+    },
+    {
+      "field": "business.contract",
+      "label": "TODO: наличие договора и минимальные реквизиты исполнителя"
+    },
+    {
+      "field": "business.equipment",
+      "label": "TODO: используемый инструмент, включая подтверждение гидроинструмента"
+    },
+    {
+      "field": "business.arrivalTime",
+      "label": "TODO: срок выезда и условия согласования даты работ"
+    },
+    {
+      "field": "source.listingDescription",
+      "label": "TODO: полный читаемый текст описания объявления"
+    },
+    {
+      "field": "meta.siteUrl",
+      "label": "TODO: публичный домен сайта для canonical, Open Graph, robots.txt и sitemap.xml"
+    },
+    {
+      "field": "reviews[].datePublished",
+      "label": "TODO: годы отзывов Ильи от 26 октября, Вадима от 15 июля и МАСТЕРА от 9 января — на скриншотах отсутствуют"
+    },
+    {
+      "field": "reviews[7].text",
+      "label": "TODO: полный текст отзыва Максима, если многоточие скрывает продолжение"
+    },
+    {
+      "field": "business.showPhone",
+      "label": "TODO: после добавления реального телефона включить showPhone"
+    },
+    {
+      "field": "telegram",
+      "label": "TODO: настроить TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID в .env на сервере"
+    },
+    {
+      "field": "business.maxUrl",
+      "label": "TODO: ссылка MAX — добавить позже по указанию владельца"
+    }
+  ],
+  "page": {
+    "brandCaption": "Работа со сваями",
+    "performerLabel": "Частный исполнитель",
+    "schemaServiceType": "Срезка, срубка и распушовка железобетонных свай",
+    "socialImageAlt": "Срезка и распушовка свай — Нижний Новгород",
+    "hero": {
+      "photoPlaceholder": "Место для фотографии работ",
+      "photoNote": "Оригинальные фото — в объявлении на Авито"
+    },
+    "trust": {
+      "personalLabel": "На связи лично",
+      "ratingLabel": "Оценка на Авито",
+      "reviewCountLabel": "Отзывов об этой услуге",
+      "source": "По скриншотам Авито"
+    },
+    "sections": {
+      "services": {
+        "heading": "Точная работа.\nНа каждом оголовке.",
+        "lead": "Три задачи для подготовки свайного фундамента к следующему этапу."
+      },
+      "process": {
+        "heading": "Понятно с первого\nсообщения.",
+        "lead": "Обсуждаем задачу и стоимость до начала работ."
+      },
+      "advantages": {
+        "heading": "О работе — словами заказчиков",
+        "lead": "Аккуратность, согласованное время и порядок на участке отмечены в отзывах."
+      },
+      "works": {
+        "heading": "Результат —\nв деталях.",
+        "lead": "Оголовки, арматурные выпуски и готовые участки."
+      },
+      "reviews": {
+        "heading": "Репутация —\nв словах клиентов."
+      },
+      "faq": {
+        "heading": "До начала работ.\nВсё по делу."
+      }
+    },
+    "equipmentNote": "Способ обработки, инструмент и требования к сохранению арматуры согласуйте до начала работ.",
+    "galleryEmpty": {
+      "heading": "Фотографии с объектов",
+      "description": "Оригиналы работ доступны в объявлении на Авито. Галерея будет дополнена фотографиями исполнителя."
+    },
+    "reviewsSource": "",
+    "contact": {
+      "formHeading": "Обсудим ваш объект",
+      "formLead": "Оставьте контакт — и коротко опишите задачу.",
+      "namePlaceholder": "Как к вам обращаться",
+      "phonePlaceholder": "+7 (___) ___-__-__",
+      "noscript": "Для заявки включите JavaScript или напишите на Авито."
+    }
+  }
+}

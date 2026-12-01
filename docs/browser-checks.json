@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "layouts": [
+    {
+      "viewport": 320,
+      "scrollWidth": 320
+    },
+    {
+      "viewport": 360,
+      "scrollWidth": 360
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    {
+      "viewport": 768,
+      "scrollWidth": 768
+    },
+    {
+      "viewport": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "form": [
+    "invalid phone rejected",
+    "draft created without sending",
+    "clipboard copy",
+    "mailto branch opens composer",
+    "no persistence"
+  ],
+  "nativeDetails": true,
+  "noJavaScriptContent": true,
+  "consoleErrors": [],
+  "externalRequests": [],
+  "noJavaScriptFormSubmissionBlocked": true
+}

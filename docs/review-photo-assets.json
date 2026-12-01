@@ -1,0 +1,128 @@
+{
+  "source": "Файлы отзывов, предоставленные пользователем; связь с отзывами проверена по текстам с нормализацией пробелов.",
+  "groups": [
+    {
+      "group": 1,
+      "author": "Игорь шишкин",
+      "reviewText": "Исполнителя рекомендую. Пунктуальный. Ответственный. Старательный. Работу выполнил на отлично.",
+      "textFile": "отзывы/1.txt",
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-1-1.webp",
+          "thumbnail": "assets/img/reviews/review-1-1-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 320,
+          "alt": "Работы на участке",
+          "caption": "Работы на участке",
+          "original": "отзывы/1.webp"
+        },
+        {
+          "src": "assets/img/reviews/review-1-2.webp",
+          "thumbnail": "assets/img/reviews/review-1-2-thumb.webp",
+          "width": 718,
+          "height": 956,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 320,
+          "alt": "Обработка железобетонной сваи",
+          "caption": "Обработка железобетонной сваи",
+          "original": "отзывы/1.1.png"
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "author": "Александра",
+      "reviewText": "Это единственный человек на Авито,который отозвался взяться за работу!Все было выполнено качественно и в срок,как и договаривались.\r\nПо больше бы таких ответственных и отзывчивых представителей данных услуг",
+      "textFile": "отзывы/2.txt",
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-2-1.webp",
+          "thumbnail": "assets/img/reviews/review-2-1-thumb.webp",
+          "width": 1280,
+          "height": 589,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 110,
+          "alt": "Сваи на объекте",
+          "caption": "Сваи на объекте",
+          "original": "отзывы/2.png"
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "author": "Игорь",
+      "reviewText": "За один день Артем распушил 108 свай 20*20 все быстро аккуратно!",
+      "textFile": "отзывы/3.txt",
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-3-1.webp",
+          "thumbnail": "assets/img/reviews/review-3-1-thumb.webp",
+          "width": 881,
+          "height": 1173,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 320,
+          "alt": "Общий вид свайного поля",
+          "caption": "Общий вид свайного поля",
+          "original": "отзывы/3.png"
+        }
+      ]
+    },
+    {
+      "group": 4,
+      "author": "частник",
+      "reviewText": "Работа по распушовке свай выполнена мусор собран, что редко встречается! Рекомендую к сотрудничеству.",
+      "textFile": "отзывы/4.txt",
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-4-1.webp",
+          "thumbnail": "assets/img/reviews/review-4-1-thumb.webp",
+          "width": 879,
+          "height": 1175,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 321,
+          "alt": "Оголовки свай с выпусками арматуры",
+          "caption": "Оголовки свай с выпусками арматуры",
+          "original": "отзывы/4.png"
+        },
+        {
+          "src": "assets/img/reviews/review-4-2.webp",
+          "thumbnail": "assets/img/reviews/review-4-2-thumb.webp",
+          "width": 874,
+          "height": 1171,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 322,
+          "alt": "Демонтированный бетон на участке",
+          "caption": "Демонтированный бетон на участке",
+          "original": "отзывы/4.1.png"
+        }
+      ]
+    },
+    {
+      "group": 5,
+      "author": "Николай",
+      "reviewText": "Распушили сваи, все быстро и четко, всем советую, профессионалы своего дела!",
+      "textFile": "отзывы/5.txt",
+      "photos": [
+        {
+          "src": "assets/img/reviews/review-5-1.webp",
+          "thumbnail": "assets/img/reviews/review-5-1-thumb.webp",
+          "width": 885,
+          "height": 1178,
+          "thumbnailWidth": 240,
+          "thumbnailHeight": 319,
+          "alt": "Оголовок сваи с выпусками арматуры",
+          "caption": "Оголовок сваи с выпусками арматуры",
+          "original": "отзывы/5.png"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "photos": 7,
+    "sourceBytes": 19158396,
+    "fullBytes": 1155626,
+    "thumbnailBytes": 110416
+  }
+}

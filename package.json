@@ -1,0 +1,16 @@
+{
+  "name": "pile-service-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Лендинг частного исполнителя по срезке, срубке и распушовке свай в Нижнем Новгороде",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs && node scripts/check-phone.mjs && node scripts/check-request.mjs && node scripts/check-server.mjs"
+  }
+}
