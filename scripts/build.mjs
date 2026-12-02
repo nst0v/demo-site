@@ -44,6 +44,7 @@ export async function build({ outDir = resolve(root, 'dist'), env: overrides = {
   const business = data.business;
   const page = data.page;
   const staticHosting = env.STATIC_HOSTING === 'true';
+  if (staticHosting) data.steps[0].description = 'Напишите на Авито. Расскажите об объекте и пришлите фотографии свай.';
   const telegramEnabled = Boolean(env.TELEGRAM_BOT_TOKEN?.trim() && env.TELEGRAM_CHAT_ID?.trim());
   const showPhone = Boolean(!staticHosting && business.showPhone && business.phone);
   if (showPhone) assert(/^\+?[\d\s()-]{7,32}$/.test(business.phone), 'Некорректный телефон исполнителя');
@@ -164,7 +165,7 @@ export async function build({ outDir = resolve(root, 'dist'), env: overrides = {
     <section id="voprosy" class="section wrap faq-layout"><div class="faq-heading">${sectionHead('05', 'Вопросы и ответы', page.sections.faq.heading)}<p>Остались вопросы?<br>Обсудим вашу задачу лично.</p>${channels()}</div><div class="faq-list">${data.faq.map((item, i) => `<details${i === 0 ? ' open' : ''}><summary>${escape(item.question)}<span>${icon('plus')}</span></summary><p>${escape(item.answer)}</p></details>`).join('')}</div></section>
     <section id="kontakty" class="section contact-section"><div class="wrap contact-layout">
       <div class="contact-copy reveal"><p class="section-kicker"><span>06 /</span> Начнём с вашей задачи</p><h2>${lines(data.contact.heading)}</h2><p>${escape(data.contact.description)}</p><div class="contact-actions">${channels()}</div><div class="contact-details">${showPhone ? `<a class="contact-phone" href="tel:${escape(business.phone.replace(/[^+\d]/g, ''))}">${escape(business.phone)}</a>` : ''}<p>${icon('location')}<span>${escape(business.area)}</span></p><p class="contact-signature">${escape(business.name)} <span>/ Частный исполнитель</span></p></div></div>
-      <div id="zayavka" class="form-panel reveal"><div class="form-topline"><span class="location-dot"></span> На связи лично</div><h3>${escape(page.contact.formHeading)}</h3><p>${escape(page.contact.formLead)}</p>
+      <div id="zayavka" class="form-panel reveal"><div class="form-topline"><span class="location-dot"></span> На связи лично</div><h3>${escape(page.contact.formHeading)}</h3><p>${escape(staticHosting ? 'Напишите на Авито и коротко опишите задачу.' : page.contact.formLead)}</p>
         ${requestPanel}
       </div></div></section>
   </main>
