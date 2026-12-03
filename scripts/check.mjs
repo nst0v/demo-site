@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
+import { execFile } from 'node:child_process';
 import { cp, mkdir, mkdtemp, readFile, readdir, stat, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { promisify } from 'node:util';
 import { build } from './build.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -238,6 +240,17 @@ try {
   assert(/class="gallery-open"[\s\S]*?<img[^>]+srcset="[^"]+"[^>]+sizes="[^"]+"[^>]+loading="lazy"/.test(photoHtml), 'Фото галереи должны быть адаптивными и ленивыми');
   assert(photoHtml.includes('<dialog id="lightbox"'));
   assert.deepEqual(parsePhotoGroups(photoHtml).works, fixture.gallery);
+
+  await cp(join(root, 'scripts/build-pages.mjs'), join(fixtureRoot, 'scripts/build-pages.mjs'));
+  await promisify(execFile)(process.execPath, [join(fixtureRoot, 'scripts/build-pages.mjs')], { cwd: fixtureRoot, env: { ...process.env, ...noSecrets }, timeout: 15000 });
+  const pagesUrl = 'https://nst0v.github.io/demo-site/';
+  const pagesHtml = await checkPage({ ...photos, outDir: fixtureRoot, siteUrl: pagesUrl });
+  assert(pagesHtml.includes(`<link rel="canonical" href="${pagesUrl}">`));
+  for (const className of ['hero-actions', 'mobile-actions']) {
+    const actions = pagesHtml.match(new RegExp(`<div class="${className}"[^>]*>([\\s\\S]*?)<\\/div>`))?.[1];
+    assert(actions?.includes('href="tel:+79991234567"') && actions.includes('Позвонить'), 'Pages должен сохранять кнопки звонка');
+    assert(actions.includes('href="#zayavka"') && actions.includes('Оставить заявку'), 'Pages должен сохранять переход к форме заявки');
+  }
 
   const galleryFixture = fixture.gallery;
   fixture.gallery = [];

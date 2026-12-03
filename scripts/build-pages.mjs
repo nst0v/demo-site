@@ -5,7 +5,7 @@ import { build } from './build.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const siteUrl = 'https://nst0v.github.io/demo-site/';
-const { outDir } = await build({ env: { SITE_URL: siteUrl, STATIC_HOSTING: 'true' } });
+const { outDir } = await build({ env: { SITE_URL: siteUrl } });
 
 for (const name of ['index.html', 'robots.txt', 'sitemap.xml']) {
   await copyFile(resolve(outDir, name), resolve(root, name));
